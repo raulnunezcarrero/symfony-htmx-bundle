@@ -1,0 +1,7 @@
+services:
+    Raulnunezcarrero\SymfonyHtmxBundle\:
+        resource: '../../*'
+        exclude: '../../{DependencyInjection,Entity,Tests}'
+
+    Raulnunezcarrero\SymfonyHtmxBundle\Twig\HtmxExtension:
+        tags: ['twig.extension']

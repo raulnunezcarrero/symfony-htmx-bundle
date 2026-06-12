@@ -1,0 +1,26 @@
+{
+    "name": "raulnunezcarrero/symfony-htmx-bundle",
+    "description": "Makes it easy to use HTMX in Symfony with Twig helpers, request detection, and partial rendering",
+    "type": "symfony-bundle",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2",
+        "symfony/framework-bundle": "^6.4 || ^7.0",
+        "twig/twig": "^3.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.0 || ^11.0",
+        "symfony/phpunit-bridge": "^6.4 || ^7.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Raulnunezcarrero\\SymfonyHtmxBundle\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Raulnunezcarrero\\SymfonyHtmxBundle\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "stable"
+}
